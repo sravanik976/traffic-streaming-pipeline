@@ -1,0 +1,21 @@
+{
+  "corridor": "I-95",
+  "segments": [
+    {"segment_id": "I95-NB-0010", "direction": "NB", "start_mp": 10.0, "end_mp": 12.4, "lanes": 4, "free_flow_mph": 65, "toll_plaza": "PLZ-11", "base_volume_vph": 5200},
+    {"segment_id": "I95-NB-0012", "direction": "NB", "start_mp": 12.4, "end_mp": 15.1, "lanes": 4, "free_flow_mph": 65, "toll_plaza": null,     "base_volume_vph": 5000},
+    {"segment_id": "I95-NB-0015", "direction": "NB", "start_mp": 15.1, "end_mp": 18.0, "lanes": 3, "free_flow_mph": 60, "toll_plaza": "PLZ-16", "base_volume_vph": 4100},
+    {"segment_id": "I95-NB-0018", "direction": "NB", "start_mp": 18.0, "end_mp": 21.7, "lanes": 3, "free_flow_mph": 65, "toll_plaza": null,     "base_volume_vph": 3900},
+    {"segment_id": "I95-SB-0021", "direction": "SB", "start_mp": 21.7, "end_mp": 18.0, "lanes": 3, "free_flow_mph": 65, "toll_plaza": null,     "base_volume_vph": 3800},
+    {"segment_id": "I95-SB-0018", "direction": "SB", "start_mp": 18.0, "end_mp": 15.1, "lanes": 3, "free_flow_mph": 60, "toll_plaza": "PLZ-16", "base_volume_vph": 4200},
+    {"segment_id": "I95-SB-0015", "direction": "SB", "start_mp": 15.1, "end_mp": 12.4, "lanes": 4, "free_flow_mph": 65, "toll_plaza": null,     "base_volume_vph": 5100},
+    {"segment_id": "I95-SB-0012", "direction": "SB", "start_mp": 12.4, "end_mp": 10.0, "lanes": 4, "free_flow_mph": 65, "toll_plaza": "PLZ-11", "base_volume_vph": 5300}
+  ],
+  "vehicle_classes": [
+    {"vehicle_class": "MOTORCYCLE", "axles": 2, "share": 0.01, "toll": 3.25},
+    {"vehicle_class": "CAR",        "axles": 2, "share": 0.82, "toll": 4.50},
+    {"vehicle_class": "BUS",        "axles": 3, "share": 0.02, "toll": 11.25},
+    {"vehicle_class": "TRUCK_2AX",  "axles": 2, "share": 0.05, "toll": 9.00},
+    {"vehicle_class": "TRUCK_3AX",  "axles": 3, "share": 0.04, "toll": 13.50},
+    {"vehicle_class": "TRUCK_5AX",  "axles": 5, "share": 0.06, "toll": 22.50}
+  ]
+}
